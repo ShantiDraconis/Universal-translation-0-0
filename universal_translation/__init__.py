@@ -3,6 +3,7 @@ Universal Translation Engine 0/0
 
 A modular framework for universal translation integrating phonemes,
 Harappan signs, multiple linguistic families, symbolic analysis and numerology.
+A symbolic framework for Harappan decoding and universal language mapping.
 """
 
 __version__ = "0.1.0"
